@@ -2,6 +2,6 @@
 | --- | --- | --- |
 | Flutrack | https://github.com/flutrack | https://github.com/diogenisal |
 | Mapito | https://github.com/map1t0 | https://github.com/mkamgit |
-| SocialSkip | https://github.com/vidoodlics | https://github.com/cilioudi |
+| SocialSkip | https://github.com/vidoodlics | https://github.com/merkourisa |
 | Data visualization | https://github.com/ioniodi/twitter-stream-globe | https://github.com/diogenisal |
-| Javascript educational video game | https://github.com/ioniodi/Super-Mario | https://github.com/bgarnb https://github.com/merkourisa |
+| Javascript educational video game | https://github.com/ioniodi/Super-Mario | https://github.com/bgarnb |
