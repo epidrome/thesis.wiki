@@ -5,7 +5,7 @@
 
 Μπορείτε να δείτε τα [διαθέσιμα θέματα για πτυχιακή](https://docs.google.com/spreadsheets/d/1ONzUNgHrYxZ23YdtDsfxNh8o4w0_Cg7BC9qc9ScX244/edit#gid=0).
 
-Η δήλωση και η επίβλεψη των θεμάτων γίνεται από τους βοηθούς με τους οποίους θα πρέπει να έρθετε σε επικοινωνία μέσω του συστήματος github issues: @bgarnb @merkourisa @cilioudi @diogenisAl @mkamgit 
+Η δήλωση και η επίβλεψη των θεμάτων γίνεται από τους βοηθούς με τους οποίους θα πρέπει να έρθετε σε επικοινωνία μέσω του συστήματος github issues: @bgarnb @merkourisa @diogenisAl @mkamgit @c15pati
 
 ## Πριν την δήλωση στη γραμματεία
 
