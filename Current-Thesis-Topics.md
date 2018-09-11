@@ -7,3 +7,4 @@
 | Javascript educational video game | https://github.com/ioniodi/Super-Mario | https://github.com/bgarnb |
 | Web site gem theme | https://github.com/ioniodi/minimal-ionio | https://github.com/epidrome |
 | Scholar gem theme | https://github.com/ioniodi/scholardi | https://github.com/epidrome |
+| HTML presentation with audience response | | https://github.com/epidrome |
