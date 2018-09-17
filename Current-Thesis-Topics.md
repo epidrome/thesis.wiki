@@ -1,4 +1,4 @@
-| Τίτλος θέματος (Βελτιώσεις και επεκτάσεις στα παρακάτω συστήματα:) |	url |	supervisors |
+| Τίτλος θέματος | Βελτιώσεις και επεκτάσεις στα παρακάτω συστήματα |	supervisors |
 | --- | --- | --- |
 | Flutrack | https://github.com/flutrack | https://github.com/diogenisal |
 | Mapito | https://github.com/map1t0 | https://github.com/mkamgit |
