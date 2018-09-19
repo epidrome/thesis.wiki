@@ -1,6 +1,6 @@
 | Τίτλος θέματος | Βελτιώσεις και επεκτάσεις στα παρακάτω συστήματα |	supervisors |
 | --- | --- | --- |
-| Flutrack | https://github.com/flutrack | https://github.com/diogenisal |
+| Flutrack | https://github.com/flutrack | https://github.com/epidrome |
 | Mapito | https://github.com/map1t0 | https://github.com/mkamgit |
 | SocialSkip | https://github.com/vidoodlics | https://github.com/epidrome |
 | Data visualization | https://github.com/ioniodi/twitter-stream-globe | https://github.com/diogenisal |
