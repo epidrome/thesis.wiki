@@ -4,4 +4,4 @@
 | Scholar gem theme | https://github.com/ioniodi/scholardi | 
 | Command line web interface | [example1-haxor-news](https://github.com/donnemartin/haxor-news) [example2-reddit-reader](https://github.com/michael-lazar/rtv) | 
 | fantasy computer | [1](https://github.com/paladin-t/fantasy), [2](https://github.com/hundredrabbits/awesome-uxn) |
-| bootstraped software | [1](http://collapseos.org/) [2](https://www.youtube.com/watch?v=3b4rz6oIRic) | 
+| bootstraped software | [1](https://damaged.bleu255.com/) [2](https://www.youtube.com/watch?v=3b4rz6oIRic) | 
