@@ -1,4 +1,4 @@
-| Τίτλος θέματος | Βελτιώσεις και επεκτάσεις στα παρακάτω συστήματα |
+| Τίτλος θέματος | Βελτιώσεις και επεκτάσεις στα παρακάτω συστήματα-ιδέες |
 | --- | --- |
 | Web site gem theme | https://github.com/ioniodi/minimal-ionio | 
 | Scholar gem theme | https://github.com/ioniodi/scholardi | 
