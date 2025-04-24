@@ -8,4 +8,4 @@
 | bootstraped software | [1](https://damaged.bleu255.com/) [2](https://tinlizzie.org/VPRIPapers/tr2015004_cuneiform.pdf) | 
 | visual programming | [1](https://worrydream.com/refs/Kim_1988_-_Viewpoint,_Toward_a_Computer_for_Visual_Thinkers.pdf) [2](https://www.youtube.com/watch?v=3b4rz6oIRic) |
 | object oriented | [1](https://squeak.org/) [2](https://youtube.com/watch?v=BUud1gcbS9k&feature=shared) |
-| augmented physical book | |
+| augmented physical book | [1](https://apothesis.eap.gr/archive/item/71542) [2]() |
